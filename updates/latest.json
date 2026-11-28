@@ -1,9 +1,9 @@
 {
-  "version": "3.0.180",
-  "notes": "- Opening the Revive Editor shows the \\\"Opening the editor\\\" screen the moment you click, and closing it takes you straight back to your clips, with no pause either way.\n- Clips on the clips page can play at 1\u00d7, 1.5\u00d7, 2\u00d7 or 3\u00d7: press the speed pill on the picture. The speed you pick holds for every clip.",
-  "url": "https://revivestudio.app/updates/Revive-3.0.180.dmg",
+  "version": "3.0.181",
+  "notes": "- Revive works with Claude. Connect it once in Account (Connect Claude: two copy-and-paste commands), then start in a Claude chat: drop your recording in and type /revive:clip. Claude reads your files and context, finds the moments and writes the hooks; you pick; Claude edits each clip; Revive makes them exactly as edited.\n- Claude's hooks go on screen word for word, and its cuts, B-roll and song are kept as it chose them. Revive still lands every cut cleanly on the sound and cuts the ums and stutters.\n- A new Claude Library in Studio, next to Library, holds everything made with Claude. A badge on the menu shows when something new has come in.",
+  "url": "https://revivestudio.app/updates/Revive-3.0.181.dmg",
   "mirrors": [
-    "https://github.com/jlundula07/revive-site/releases/download/v3.0.180/Revive-3.0.180.dmg"
+    "https://github.com/jlundula07/revive-site/releases/download/v3.0.181/Revive-3.0.181.dmg"
   ],
-  "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTbEFZeExIMWhXYVg0QXMwS3JtRTg4ZlN1aUtYWW8yVmx4b1VBRC9tTDF1UEFJakUzd1BLZHQwcThiRkhuQ2RtY1hSUGc1Ri9GamMvRnNHOWtTdDVwRGsxV1Ruc00yUmdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODgxMzkxCWZpbGU6UmV2aXZlLTMuMC4xODAuZG1nCmJTWmJISnkyUERWZGp2VWNUQ0xMR2M1WXUrUUJCYW1yQTM4NmJsaVlEbGtSM2JKN2dWMHREaVdyRkh6eWMwdUM5Q2tacHlMMGowSkxQYWdWWUtRaUJnPT0K"
+  "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTbEFZeExIMWhXYVJ4OHZqRExqTFkvcTdvbnlKTHFsNGNFaUpIZ0wzaEt2ZHQrNUNNWmZIZDc5K1RGUGxVMS8raWtNcVNRV1l3dDZHdHF5OTZnRDdhWDlRdmhVcG1FZ3dFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTAzNTg2CWZpbGU6UmV2aXZlLTMuMC4xODEuZG1nCnJIenJXSCs2YXRqTkRJWmVJdHMveWZJNW5hSVM0YmRzaUMvbmg1VkpYM2hDUk1CV2VUbnVDQlVmbjNqdXhQV0JKZWxaRkMwYVcydkoxY1dXK0dVbEJnPT0K"
 }
