@@ -1,9 +1,9 @@
 {
-  "version": "3.0.182",
-  "notes": "- Revive now shows when Claude is connected: a green \\\"Claude connected\\\" in Claude Library, and each step in Account, Connect Claude, ticks Done by itself the moment its command has run in Terminal.\n- If a step is still missing, Claude Library says which one.",
-  "url": "https://revivestudio.app/updates/Revive-3.0.182.dmg",
+  "version": "3.0.183",
+  "notes": "- With Claude, you choose the format. After you pick the moments, Claude asks which format(s) you want, and Revive won't make a clip until you've chosen. Pick more than one and you get one clip in each.\n- Every clip being made now shows its format next to its name.",
+  "url": "https://revivestudio.app/updates/Revive-3.0.183.dmg",
   "mirrors": [
-    "https://github.com/jlundula07/revive-site/releases/download/v3.0.182/Revive-3.0.182.dmg"
+    "https://github.com/jlundula07/revive-site/releases/download/v3.0.183/Revive-3.0.183.dmg"
   ],
-  "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTbEFZeExIMWhXYWZ2SVM3WGUwaHZhbElTeXk4K2JJZmZ5OC9VSTBoMXVhV2ZIQ0ZNeHJ6QVREOHN2UkMyRFg4M241L1JibWVrcmxhV2hRd00vYnhGVXpIMjJnaE1qZ3d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTEzNTczCWZpbGU6UmV2aXZlLTMuMC4xODIuZG1nCmZVbFV5TlpIczhiLzV4TGhiNy9VNlh3TWp6cHJncXY3dFl1Y2wvUDJnMU4rWk1KUVRHdmJEZWdnb0ladTZod21hK01lSHBIdnBpdWt2Tlc0YXo1VkR3PT0K"
+  "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTbEFZeExIMWhXYVJMM3hXK0EyeENmK1p1TlUxSW5WblRFbXRVSkhIdHpBcTJLVUJTbm1FNHM3NjMwMjlkeGJISXJsenRPVFBPQ2hJcEZ1TU9tYWdHYStqMlZrUjR1UkE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTE5NzE0CWZpbGU6UmV2aXZlLTMuMC4xODMuZG1nCktJUWhvKytHN2JvOFNrbi9VOEpBWkVFQVZNRXd6QmdTZ2IxeHZTSHRNT3N5ajFVeHdUUkNKMjFwVDN5bTl0c1dQQ1dUdVQxcGNJNEZha0lnMlR1akNRPT0K"
 }
