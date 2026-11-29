@@ -1,9 +1,9 @@
 {
-  "version": "3.0.184",
-  "notes": "- Claude edits, Revive makes. In the Claude chat, Claude finds shorts, long-form moments and carousels, and labels each one itself: Connection reel, Conversion carousel and so on.\n- Once the moments are in Claude Library, Revive asks you a few questions for each kind: formats and pace for shorts, pace for long-form, formats for carousels, and anything to know. Then it gives you one prompt to paste into the same Claude chat.\n- Claude then edits every clip in that chat, long-forms and carousels included, and Revive makes them exactly as edited.",
-  "url": "https://revivestudio.app/updates/Revive-3.0.184.dmg",
+  "version": "3.0.186",
+  "notes": "- On a Claude recording you pick the moments first, then press the credits button: nothing is made. The questions pop up right there, only for the kinds you picked (reels, long-form, carousels).\n- When you're done, you get one prompt with just the moments you picked and your answers. Copy it into your Claude chat and Claude edits them.\n- Every Claude moment shows whether it's a connection or a conversion piece, and the top of the page shows the prompt again if you need it.",
+  "url": "https://revivestudio.app/updates/Revive-3.0.186.dmg",
   "mirrors": [
-    "https://github.com/jlundula07/revive-site/releases/download/v3.0.184/Revive-3.0.184.dmg"
+    "https://github.com/jlundula07/revive-site/releases/download/v3.0.186/Revive-3.0.186.dmg"
   ],
-  "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTbEFZeExIMWhXYWZVZEtRMmpweUtQMEJGc2lZMktkaXRHMlZYaTRBL0hhNU4rQ3pKdGgzQ1JCT2U2c2tESDhQSitmRXIyNUV0cE5xYVdiUkkrUHF2Uzd3ZmhOQXh4THdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTIxMjM1CWZpbGU6UmV2aXZlLTMuMC4xODQuZG1nCmNQT2FBUWJ4UTdFTHVjM0owMndSSWxNNzh3REluVXlMbzhYRlIrU0NjYU4vQy9sVkxLMDF5ZmpnSmpMdlg5aFFncCtBSkJxM2VWMUFtUkxvVTlBS0J3PT0K"
+  "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTbEFZeExIMWhXYWF3NXVIQmkrcGVVTDZQbC9aSnpCZ0JvYk5LRmM1NnlDTlgvK2kyaktEeFVQcStrRGpibGhvRi83UGg5WHhTMms5Mlhyc3NLQXFxZjFaRkhBcldjY0FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTQ3MzIxCWZpbGU6UmV2aXZlLTMuMC4xODYuZG1nCkpjRlNTaHNtb0JSbnEvbjFkdFpZdEZ2WDM3Rnl1a2RidHpqMldMQzBWZVhNRFJXNGJ0OUdIVmdNTHZPYVVlajFlbU0wOXVaakt6SlNrZ2srUXJhMUN3PT0K"
 }
