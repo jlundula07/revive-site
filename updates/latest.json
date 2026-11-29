@@ -1,9 +1,9 @@
 {
-  "version": "3.0.181",
-  "notes": "- Revive works with Claude. Connect it once in Account (Connect Claude: two copy-and-paste commands), then start in a Claude chat: drop your recording in and type /revive:clip. Claude reads your files and context, finds the moments and writes the hooks; you pick; Claude edits each clip; Revive makes them exactly as edited.\n- Claude's hooks go on screen word for word, and its cuts, B-roll and song are kept as it chose them. Revive still lands every cut cleanly on the sound and cuts the ums and stutters.\n- A new Claude Library in Studio, next to Library, holds everything made with Claude. A badge on the menu shows when something new has come in.",
-  "url": "https://revivestudio.app/updates/Revive-3.0.181.dmg",
+  "version": "3.0.182",
+  "notes": "- Revive now shows when Claude is connected: a green \\\"Claude connected\\\" in Claude Library, and each step in Account, Connect Claude, ticks Done by itself the moment its command has run in Terminal.\n- If a step is still missing, Claude Library says which one.",
+  "url": "https://revivestudio.app/updates/Revive-3.0.182.dmg",
   "mirrors": [
-    "https://github.com/jlundula07/revive-site/releases/download/v3.0.181/Revive-3.0.181.dmg"
+    "https://github.com/jlundula07/revive-site/releases/download/v3.0.182/Revive-3.0.182.dmg"
   ],
-  "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTbEFZeExIMWhXYVJ4OHZqRExqTFkvcTdvbnlKTHFsNGNFaUpIZ0wzaEt2ZHQrNUNNWmZIZDc5K1RGUGxVMS8raWtNcVNRV1l3dDZHdHF5OTZnRDdhWDlRdmhVcG1FZ3dFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTAzNTg2CWZpbGU6UmV2aXZlLTMuMC4xODEuZG1nCnJIenJXSCs2YXRqTkRJWmVJdHMveWZJNW5hSVM0YmRzaUMvbmg1VkpYM2hDUk1CV2VUbnVDQlVmbjNqdXhQV0JKZWxaRkMwYVcydkoxY1dXK0dVbEJnPT0K"
+  "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTbEFZeExIMWhXYWZ2SVM3WGUwaHZhbElTeXk4K2JJZmZ5OC9VSTBoMXVhV2ZIQ0ZNeHJ6QVREOHN2UkMyRFg4M241L1JibWVrcmxhV2hRd00vYnhGVXpIMjJnaE1qZ3d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTEzNTczCWZpbGU6UmV2aXZlLTMuMC4xODIuZG1nCmZVbFV5TlpIczhiLzV4TGhiNy9VNlh3TWp6cHJncXY3dFl1Y2wvUDJnMU4rWk1KUVRHdmJEZWdnb0ladTZod21hK01lSHBIdnBpdWt2Tlc0YXo1VkR3PT0K"
 }
